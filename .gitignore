@@ -1,0 +1,6 @@
+*
+!.gitignore
+!README.md
+!requirements.txt
+!reporting_perso.py
+!depenses_fictives.csv
